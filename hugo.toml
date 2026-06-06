@@ -68,7 +68,10 @@ disableKinds = ["taxonomy", "term", "rss"]
     reserve  = "https://app.fireflyreservations.com/reserve?propertyGUID=8b116da5-c2e9-45e4-acc7-e64ab4e5f601"
     waitlist = "https://app.fireflyreservations.com/reserve/joinwaitlist?propertyGUID=8b116da5-c2e9-45e4-acc7-e64ab4e5f601"
     map      = "https://www.google.com/maps/search/?api=1&query=10364+County+Rd+740+Princeton+TX+75407"
-    tour     = "https://www.google.com/maps/search/?api=1&query=10364+County+Rd+740+Princeton+TX+75407"
+    # The 360° virtual tour (carried over from the previous site). NOTE: this is a
+    # legacy goo.gl short link — Google is sunsetting these, so verify it still
+    # works and, if needed, replace it with the current Google Maps tour URL.
+    tour     = "https://goo.gl/maps/9URNXTdFGi63TMXj7"
 
   [params.social]
     instagram = "https://instagram.com/Hidden_Acres_RV"
